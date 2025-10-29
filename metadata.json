@@ -1,0 +1,5 @@
+{
+  "name": "Cymbal Manufacturing Chatbot",
+  "description": "A virtual assistant for Cymbal Manufacturing, answering questions about storage containers and routing custom machining requests to human representatives.",
+  "requestFramePermissions": []
+}
